@@ -157,7 +157,7 @@ export default function LandingPage() {
           title: "Mesa Based",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-with-helmet-working-roof-full-shot_23-2149343662.jpg?_wi=2"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C8qdFFz1mYcB3HobS51N7GIdpb/uploaded-1776102059324-zt4rfvx1.png"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
       imageAlt="professional roofing team on site"
