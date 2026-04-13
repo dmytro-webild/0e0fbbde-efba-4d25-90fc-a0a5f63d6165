@@ -110,7 +110,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-working-with-protection-helmet-full-shot_23-2149343641.jpg?_wi=2"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C8qdFFz1mYcB3HobS51N7GIdpb/uploaded-1776101786284-9lr769wr.png"
       imageAlt="professional residential roofing service mesa az"
       avatars={[
         {
