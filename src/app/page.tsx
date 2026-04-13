@@ -68,7 +68,7 @@ export default function LandingPage() {
           handle: "Local Resident",
           testimonial: "My roof was thoroughly inspected. All my concerns were addressed before I even asked about them.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/man-working-with-protection-helmet-full-shot_23-2149343641.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-working-with-protection-helmet-full-shot_23-2149343641.jpg?_wi=1",
           imageAlt: "professional residential roofing service mesa az",
         },
         {
@@ -76,7 +76,7 @@ export default function LandingPage() {
           handle: "Local Guide",
           testimonial: "These guys are the greatest! We just had them do a total reroof and makeover. Could not be more pleased.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/man-with-helmet-working-roof-full-shot_23-2149343662.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-with-helmet-working-roof-full-shot_23-2149343662.jpg?_wi=1",
           imageAlt: "professional residential roofing service mesa az",
         },
         {
@@ -84,7 +84,7 @@ export default function LandingPage() {
           handle: "Mesa Homeowner",
           testimonial: "Very happy with the outcome, speed of work and price.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/couple-signing-papers-fr-new-house_23-2149383566.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/couple-signing-papers-fr-new-house_23-2149383566.jpg?_wi=1",
           imageAlt: "professional residential roofing service mesa az",
         },
         {
@@ -92,7 +92,7 @@ export default function LandingPage() {
           handle: "Homeowner",
           testimonial: "I give 5-stars for the quality of workmanship. Highly recommend.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/novel-man-book-confidence-pen_1134-1266.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/novel-man-book-confidence-pen_1134-1266.jpg?_wi=1",
           imageAlt: "professional residential roofing service mesa az",
         },
         {
@@ -100,7 +100,7 @@ export default function LandingPage() {
           handle: "Local Resident",
           testimonial: "Professional, fast, and excellent communication throughout the process.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/positive-tourist-using-mobile-app_1262-18583.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/positive-tourist-using-mobile-app_1262-18583.jpg?_wi=1",
           imageAlt: "professional residential roofing service mesa az",
         },
       ]}
@@ -110,7 +110,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-working-with-protection-helmet-full-shot_23-2149343641.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/man-working-with-protection-helmet-full-shot_23-2149343641.jpg?_wi=2"
       imageAlt="professional residential roofing service mesa az"
       avatars={[
         {
@@ -157,7 +157,7 @@ export default function LandingPage() {
           title: "Mesa Based",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-with-helmet-working-roof-full-shot_23-2149343662.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/man-with-helmet-working-roof-full-shot_23-2149343662.jpg?_wi=2"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
       imageAlt="professional roofing team on site"
@@ -203,7 +203,7 @@ export default function LandingPage() {
           handle: "Local Resident",
           testimonial: "My initial meeting with Express Roofing was great. My roof was thoroughly inspected. All my concerns were addressed.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/couple-signing-papers-fr-new-house_23-2149383566.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/couple-signing-papers-fr-new-house_23-2149383566.jpg?_wi=2",
         },
         {
           id: "2",
@@ -211,7 +211,7 @@ export default function LandingPage() {
           handle: "Local Guide",
           testimonial: "These guys are the greatest! We just had them do a total reroof and makeover. Could not be more pleased.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/novel-man-book-confidence-pen_1134-1266.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/novel-man-book-confidence-pen_1134-1266.jpg?_wi=2",
         },
         {
           id: "3",
@@ -219,7 +219,7 @@ export default function LandingPage() {
           handle: "Mesa Homeowner",
           testimonial: "Very happy with the outcome, speed of work and price. Highly recommend.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/positive-tourist-using-mobile-app_1262-18583.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/positive-tourist-using-mobile-app_1262-18583.jpg?_wi=2",
         },
         {
           id: "4",
